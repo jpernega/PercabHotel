@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Percab Hotel Rural</title>
+        <link rel="stylesheet" href="css/estilos.css">
+        <script src="js/main.js"></script>
+    </head>
+
+    <body>
+
+        <div class="migas">Inicio</div>
+        <header>
+            <img src="imagenes/logo.png" alt="Logo Percab" class="logo">
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="galeria.html">Galería</a>
+                <a href="registro.html">Registro</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="login.html"> <img src="imagenes/usuario.png" width="20" alt=""></a>
+            </nav>
+            
+            <div class="buscador">
+                <input type="text" id="buscadorInput" placeholder="Buscar...">
+            </div>
+        </header>
+
+        <div class="hero-video">
+            <video autoplay muted loop playsinline>
+                <source src="video/hotel.mp4" type="video/mp4">
+                Tu navegador no soporta vídeo.
+            </video>
+
+            <div class="hero-content">
+                <h1>Percab Hotel Rural</h1>
+                <p>Descanso, naturaleza y elegancia en un solo lugar</p>
+            </div>
+        </div>
+
+
+
+        <main>
+            <h1>Bienvenidos a Percab Hotel Rural</h1>
+        
+            <p>
+                Esta web NO ES OFICIAL - Percab Hotel Rural, es un ejericicio practico del CIFO Sabadell.
+            </p>
+        
+            <p>
+                Percab Hotel Rural nace con la motivación de ofrecer una experiencia de descanso
+                en plena naturaleza, combinando tranquilidad, comodidad y tradición rural. Nuestro objetivo es que cada huésped
+                se sienta como en casa, disfrutando de
+                un entorno único y de un trato cercano y personalizado.
+            </p>
+        
+            <!-- Contenedor para el SLIDER -->
+            <div class="galeria-index" id="galeria">
+
+                <button id="botonBack" class="slider-btn back">&#10094;</button>
+
+                <figure class="medium">
+                    <img class="portrait fit" src="imagenes/hotel1.jpg" alt="Vista exterior del hotel">
+
+                </figure>
+
+                <figure class="medium">
+                    <img class="portrait fit" src="imagenes/hotel2.jpg" alt="Vista exterior del hotel">
+                </figure>
+
+                <figure class="medium">
+                    <img class="portrait fit" src="imagenes/hotel3.jpg" alt="Vista exterior del hotel">
+                </figure>
+
+                <figure class="medium">
+                    <img class="portrait fit" src="imagenes/hotel4.jpg" alt="Vista exterior del hotel">
+                </figure>
+
+                <button id="botonNext" class="slider-btn next">&#10095;</button>
+            </div>
+
+            <!-- Video -->
+            <video id="video" width="600" controls autoplay>
+                    <source src="video/video1.mp4" type="video/mp4">
+                    Tu navegador no soporta video.
+            </video>
+
+            <!-- Video YOUTUBE -->
+            <!-- 
+            <div class="video-container">
+                    <iframe width="560" height="315" src="https://www.youtube.com/watch?v=upWGHSVFgfg" title="YouTube video player"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                -->
+        </main> 
+        
+
+        <footer class="footer">
+            <div class="footer-container">
+
+                <div class="footer-col">
+                    <h2>Contacto</h2>
+                    <p>CIFO Sabadell</p>
+                    <p>Sabadell</p>
+                    <p>Tel: +34 600 000 000</p>
+                    <p>info@percabhotelrural.com</p>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Navegación</h2>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="reserva.html">Reserva</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h2>Legal</h2>
+                    <ul>
+                        <li><a href="privacidad.html">Privacidad</a></li>
+                        <li><a href="cookies.html">Cookies</a></li>
+                        <li><a href="legal.html">Aviso legal</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 Jorge Pernett
+            </div>
+        </footer>
+
+
+    </body>
+
+</html>

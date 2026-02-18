@@ -1,0 +1,913 @@
+/* ==============================
+   RESET GENERAL
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==============================
+   BASE
+================================ */
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: #2b2b2b;
+    background-color: #ffffff;
+    line-height: 1.6;
+    padding-top: 100px;
+}
+
+/* ==============================
+   HEADER
+================================ */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 60px;
+    background-color: #fff;
+}
+
+
+.logo {
+    height: 55px;
+}
+
+/* ==============================
+   NAVEGACIÓN
+================================ */
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #2b2b2b;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: opacity 0.3s ease;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* ==============================
+   HERO VIDEO
+================================ */
+.hero-video {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* VIDEO COMO FONDO */
+.hero-video video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 1;
+}
+
+/* CAPA OSCURA */
+.hero-video::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 2;
+}
+
+/* TEXTO SOBRE VIDEO */
+.hero-content {
+    position: absolute;
+    bottom: 60px;
+    left: 60px;
+    z-index: 3;
+    color: #ffffff;
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    letter-spacing: 1px;
+    line-height: 1.6;
+}
+
+/* ==============================
+   MIGAS DE PAN
+================================ */
+.migas {
+    font-size: 13px;
+    color: #777;
+    padding: 15px 60px;
+    background-color: #fafafa;
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* ==============================
+   CONTENIDO PRINCIPAL
+================================ */
+main {
+    max-width: 1100px;
+    margin: 100px auto;
+    padding: 0 40px;
+    text-align: center;
+}
+
+main h1 {
+    font-size: 38px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+main p {
+    max-width: 750px;
+    margin: 0 auto 25px auto;
+    font-size: 17px;
+    color: #555;
+}
+
+/* ==============================
+   FOOTER
+================================ */
+.footer {
+    background:#0f1f2e;
+    color:#ddd;
+    font-size:13px;
+    padding:40px 20px;
+}
+
+.footer-container{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.footer-col{
+    flex:1;
+    min-width:180px;
+    margin:10px;
+}
+
+.footer h4{
+    color:white;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.footer ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer li{
+    margin:6px 0;
+}
+
+.footer a{
+    color:#bbb;
+    text-decoration:none;
+}
+
+.footer a:hover{
+    color:#fff;
+}
+
+.footer-bottom{
+    text-align:center;
+    border-top:1px solid #333;
+    margin-top:25px;
+    padding-top:15px;
+    font-size:12px;
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 30px;
+    }
+
+    nav a {
+        margin-left: 15px;
+        font-size: 12px;
+    }
+
+    .hero-content {
+        bottom: 30px;
+        left: 30px;
+        max-width: 90%;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    main {
+        margin: 70px auto;
+    }
+
+    .galeria-index {
+        flex-direction: column;
+    }
+
+    .galeria-index img {
+        height: 250px;
+    }
+}
+
+
+
+/* ============================================================
+   GALERIA PAGINA
+============================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==============================
+   BASE
+================================ */
+body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+    color: #2b2b2b;
+}
+
+/* ==============================
+   HEADER
+================================ */
+header {
+    padding: 30px 60px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+nav a {
+    margin-right: 30px;
+    text-decoration: none;
+    color: #2b2b2b;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* ==============================
+   MIGAS
+================================ */
+.migas {
+    font-size: 13px;
+    color: #777;
+    padding: 15px 60px;
+    border-bottom: 1px solid #eee;
+}
+
+/* ==============================
+   GALERÍA
+================================ */
+.galeria {
+    max-width: 1400px;
+    margin: 80px auto;
+    padding: 0 60px;
+
+    /* Estilo masonry limpio */
+    column-count: 3;
+    column-gap: 30px;
+}
+
+/* IMÁGENES */
+.galeria img {
+    width: 100%;
+    margin-bottom: 30px;
+    display: block;
+    break-inside: avoid;
+    border-radius: 2px;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+    cursor: pointer;
+}
+
+/* HOVER ELEGANTE */
+.galeria img:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+@media (max-width: 1200px) {
+    .galeria {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 768px) {
+    header,
+    .migas,
+    .galeria {
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+
+    .galeria {
+        column-count: 1;
+        margin: 50px auto;
+    }
+    .contacto {
+        padding: 0 30px;
+        margin: 100px auto;
+    }
+
+    .contacto-contenido {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+}
+
+
+/* ============================================================
+   GALERIA DE FOTOS 
+============================================================== */
+.galeria-header {
+    max-width: 1400px;
+    margin: 70px auto 40px auto;
+    padding: 0 60px;
+    margin-top: 120px;
+}
+
+.galeria-header h1 {
+    font-size: 44px;
+    font-weight: 300;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.galeria-header p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #777;
+}
+
+/* ============================================================
+   CONTACTO
+============================================================== */
+.contacto {
+    max-width: 1200px;
+    margin: 120px auto;
+    padding: 0 60px;
+}
+
+.contacto h2 {
+    font-size: 38px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 60px;
+}
+
+/* GRID DOS COLUMNAS */
+.contacto-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+/* ============================================================
+   FORMULARIO
+============================================================== */
+.contacto-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contacto-form label {
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    border: 1px solid #ccc;       /* borde completo */
+    border-radius: 4px;           /* esquinas suaves */
+    padding: 12px 15px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fff;             /* fondo blanco */
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contacto-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* FOCUS: elegante */
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+    border-color: #b59a5a;
+    box-shadow: 0 0 5px rgba(181, 154, 90, 0.5);
+}
+
+
+.contacto-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+    border-bottom-color: #b59a5a;
+}
+
+/* BOTÓN */
+.contacto-form button {
+    margin-top: 40px;
+    align-self: flex-start;
+    background: none;
+    border: 1px solid #b59a5a;
+    color: #b59a5a;
+    padding: 12px 40px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contacto-form button:hover {
+    background: #b59a5a;
+    color: #ffffff;
+}
+
+/* ==============================
+   INFO + MAPA
+================================ */
+
+.contacto-mapa {
+    display: flex;
+    flex-direction: column; /* Pone los elementos uno encima del otro */
+    gap: 20px; /* Espacio entre la info y el mapa */
+}
+
+.contacto-mapa section {
+    margin-bottom: 30px;
+    background-color: #f5f5f5;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.contacto-mapa h3 {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.contacto-mapa p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.contacto-mapa iframe {
+    width: 100%;
+    height: 400px;
+    border: none;
+    filter: grayscale(100%);
+    transition: filter 0.4s ease;
+}
+
+.contacto-mapa iframe:hover {
+    filter: grayscale(0%);
+}
+
+/* ============================================================
+   FORMULARIO REGISTRO
+==============================================================*/
+.registro {
+    max-width: 600px;
+    margin: 100px auto;
+    padding: 0 40px;
+}
+
+.registro h2 {
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+}
+
+/* FORMULARIO */
+.registro form {
+    display: flex;
+    flex-direction: column;
+}
+
+.registro label {
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+/* INPUTS Y TEXTAREA */
+.registro input[type="text"],
+.registro input[type="email"],
+.registro input[type="date"],
+.registro textarea {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 12px 15px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fff;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.registro input:focus,
+.registro textarea:focus {
+    border-color: #b59a5a;
+    box-shadow: 0 0 5px rgba(181, 154, 90, 0.5);
+}
+
+/* CHECKBOX */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+/* BOTÓN */
+/* .registro button {
+    margin-top: 40px;
+    align-self: flex-start;
+    background: none;
+    border: 1px solid #b59a5a;
+    color: #b59a5a;
+    padding: 12px 40px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.registro button:hover {
+    background: #b59a5a;
+    color: #ffffff;
+} */
+
+.boton-estilo {
+    margin-top: 40px;           /* si quieres mantenerlo, si no, lo puedes eliminar */
+    align-self: flex-start;      /* si el botón está en flex, mantiene alineación */
+    background: none;
+    border: 1px solid #b59a5a;
+    color: #b59a5a;
+    padding: 12px 40px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.boton-estilo:hover {
+    background: #b59a5a;
+    color: #ffffff;
+}
+
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .registro {
+        padding: 0 25px;
+        margin: 70px auto;
+    }
+}
+
+/* ============================================================
+   REGISTRO / FORMULARIO
+============================================================== */
+.registro {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 0 40px;
+}
+
+.registro h2 {
+    font-size: 36px;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+}
+
+/* GRID DOS COLUMNAS */
+.contacto-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+}
+
+/* ==============================
+   FORMULARIO
+================================ */
+.contacto-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contacto-form label {
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 12px 15px;
+    font-size: 15px;
+    font-family: inherit;
+    background: #fff;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+    border-color: #b59a5a;
+    box-shadow: 0 0 5px rgba(181, 154, 90, 0.5);
+}
+
+/* CHECKBOX */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+/* BOTÓN */
+.contacto-form button {
+    margin-top: 40px;
+    align-self: flex-start;
+    background: none;
+    border: 1px solid #b59a5a;
+    color: #b59a5a;
+    padding: 12px 40px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contacto-form button:hover {
+    background: #b59a5a;
+    color: #ffffff;
+}
+
+/* ==============================
+   IMAGEN AL LADO
+================================ */
+.contacto-mapa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contacto-mapa img {
+    width: 100%;
+    max-width: 400px;   /* ajusta según tamaño deseado */
+    border-radius: 6px; /* opcional */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* opcional */
+}
+
+/* ==============================
+   RESPONSIVE
+================================ */
+@media (max-width: 900px) {
+    .registro {
+        padding: 0 25px;
+        margin: 70px auto;
+    }
+
+    .contacto-contenido {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .contacto-mapa img {
+        max-width: 100%;
+    }
+}
+
+/* ============================================================
+   REGISTRO / FORMULARIO
+============================================================== */
+
+.login-formulario {
+    max-width: 300px;         /* más pequeño que el formulario de contacto */
+    margin: 50px auto;        /* centrado en la página */
+    padding: 20px;
+    background-color: #f5f5f5; /* mismo fondo elegante */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.login-formulario h2 {
+    font-size: 38px;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 60px;       /* ligeramente más pequeño */
+}
+
+.login-formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;                /* espacio entre campos */
+}
+
+.login-formulario label {
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #555;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.login-formulario input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 0.9rem;
+}
+
+/* ============================================================
+   SLIDER - INDEX
+============================================================== */
+
+/* CONTENEDOR DEL SLIDER */
+.galeria-index {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 60px auto;
+    overflow: hidden; /* clave para efecto slider */
+}
+
+/* CADA IMAGEN */
+.galeria-index figure {
+    flex: 1;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* IMÁGENES */
+.galeria-index img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover; /* recorte elegante */
+    display: block;
+    transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+/* EFECTO HOVER */
+.galeria-index figure:hover img {
+    transform: scale(1.05);
+}
+
+.galeria-index {
+    position: relative;
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 60px auto;
+    overflow: hidden;
+}
+
+.galeria-index figure {
+    flex: 1;
+    margin: 0;
+}
+
+.galeria-index img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* BOTONES SLIDER */
+.slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    font-size: 30px;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 50%;
+    z-index: 10;
+}
+
+.slider-btn.back { left: 10px; }
+.slider-btn.next { right: 10px; }
+
+/* ============================================================
+   GALERIA PANTALLA COMPLETA
+============================================================== */
+
+.overlay-img {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    cursor: pointer;
+}
+
+.overlay-img img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+/* ============================================================
+   BUSCADOR
+============================================================== */
+
+.buscador input {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
